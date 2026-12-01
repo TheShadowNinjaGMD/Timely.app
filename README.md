@@ -1,5 +1,12 @@
 # Timely.app
 
+<!-- badges:begin -->
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Top language](https://img.shields.io/github/languages/top/TheShadowNinjaGMD/Timely.app)
+[![Stars](https://img.shields.io/github/stars/TheShadowNinjaGMD/Timely.app?style=flat)](https://github.com/TheShadowNinjaGMD/Timely.app/stargazers)
+[![Live demo](https://img.shields.io/badge/demo-live-brightgreen)](https://theshadowninjagmd.github.io/Timely.app/)
+<!-- badges:end -->
+
 <!-- Deployment & Repository Stats Badges -->
 [![Website Status](https://shields.io)](https://theshadowninjagmd.github.io/Timely.app/)
 [![GitHub License](https://shields.io)](./LICENSE)
@@ -114,3 +121,21 @@ Contributions keep development moving forward! Help improve the workspace by exe
 Distributed under the terms specified in the repository [LICENSE](./LICENSE) file.
 
 Built with passion for elegant design workflows by **[@TheShadowNinjaGMD](https://github.com)**.
+
+<!-- license:begin -->
+## License
+
+Released under the [MIT License](LICENSE).
+<!-- license:end -->
+
+<!-- more-projects:begin -->
+## Check Out My Other Projects
+
+| Project | Type |
+|---|---|
+| [SwiftNote](https://github.com/TheShadowNinjaGMD/SwiftNote) | macOS app |
+| [cobra-chess](https://github.com/TheShadowNinjaGMD/cobra-chess) | Chess tool |
+| [Focus-Shade](https://github.com/TheShadowNinjaGMD/Focus-Shade) | macOS app |
+| [remindersmenubar](https://github.com/TheShadowNinjaGMD/remindersmenubar) | macOS app |
+| [All projects](https://theshadowninjagmd.github.io/) | Portfolio |
+<!-- more-projects:end -->
